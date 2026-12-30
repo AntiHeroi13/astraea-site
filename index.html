@@ -109,6 +109,20 @@
   footer{margin-top:44px;border-top:1px solid var(--line);padding:22px 0 34px;
     color:var(--muted);font-size:.86rem;text-align:center}
   footer .star{color:var(--gold)}
+
+  .trust{margin:0 0 20px;background:linear-gradient(135deg,rgba(47,185,255,.12),rgba(255,47,179,.10));
+    border:1px solid rgba(47,185,255,.38);border-radius:var(--radius);padding:20px}
+  .trust h3{font-size:1.18rem;margin-bottom:8px}
+  .trust>p{color:var(--muted);max-width:860px}
+  .trust-steps{display:grid;gap:12px;margin-top:16px}
+  @media(min-width:720px){.trust-steps{grid-template-columns:repeat(3,1fr)}}
+  .trust-step{background:rgba(7,5,16,.38);border:1px solid var(--line);border-radius:14px;padding:15px}
+  .trust-step b{display:block;color:var(--gold);margin-bottom:5px}
+  .trust-step p{color:var(--muted);font-size:.92rem}
+  .trust-links{margin-top:16px;font-size:.92rem}
+  .trust-links a{font-weight:700}
+  footer nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:12px 0}
+  footer nav a{color:var(--text);font-weight:700}
 </style>
 </head>
 <body>
@@ -151,6 +165,23 @@
        <strong>preços e condições podem mudar</strong>, confira sempre na página da loja antes de comprar.</p>
     <div class="disclosure">Publicidade — links de afiliado. Se você comprar por um link desta página,
       a Astraea pode receber uma comissão da loja, sem custo extra pra você. Imagens dos cards são ilustrativas; confira o produto na loja.</div>
+
+    <div class="trust" aria-labelledby="como-funciona">
+      <h3 id="como-funciona">Como funciona: venda sem estoque</h3>
+      <p>A Astraea Achadinhos é uma vitrine de divulgação. <strong>Nós não vendemos nem guardamos os produtos anunciados:</strong>
+        ao clicar em “Ver na loja”, você compra diretamente na loja oficial indicada no card, sem custo extra por usar o link.</p>
+      <div class="trust-steps">
+        <div class="trust-step"><b>1 · A Astraea divulga</b>
+          <p>Selecionamos ofertas e publicamos o link oficial de afiliado, identificado como publicidade.</p></div>
+        <div class="trust-step"><b>2 · Você compra na loja</b>
+          <p>Pagamento, preço final, estoque, frete e prazo são confirmados na página da loja, no momento da compra.</p></div>
+        <div class="trust-step"><b>3 · A loja responde pela venda</b>
+          <p>Entrega, garantia, troca e devolução são responsabilidade da loja oficial e/ou do vendedor indicado no anúncio.</p></div>
+      </div>
+      <p class="trust-links">Se a compra for concluída pelo link, a Astraea pode receber uma comissão paga pela loja —
+        isso não aumenta o preço para você. Veja também a <a href="privacidade.html">Política de Privacidade</a>
+        e os <a href="termos.html">Termos de Uso</a>.</p>
+    </div>
 
     <div class="grid">
 
@@ -306,6 +337,10 @@
     <p><span class="star">★</span> Astraea — Achadinhos + Tech · Instagram e TikTok: @astraea.achadinhos</p>
     <p>Links de afiliado identificados como publicidade. Preços e disponibilidade podem mudar sem aviso;
        vale o que estiver na loja no momento da compra. Nenhum resultado de venda ou ganho é garantido.</p>
+    <nav aria-label="Informações legais">
+      <a href="privacidade.html">Política de Privacidade</a>
+      <a href="termos.html">Termos de Uso</a>
+    </nav>
     <p>© <span id="ano">2026</span> Astraea</p>
   </div>
 </footer>
